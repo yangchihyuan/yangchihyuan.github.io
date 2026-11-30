@@ -31,7 +31,7 @@ To be announced
 |10  |11/9  | Yang    | Regularization            | [PPTX](https://changgunguniversity-my.sharepoint.com/:p:/g/personal/d000019097_cgu_edu_tw/cQq_rVoknGFqToV4zfT0749CEgUCwsi8saYzBaGJaVrn96akMw)           | [YouTube](https://youtu.be/5Ia7UNwNil0)           |        |
 |11  |11/16 | Yang    | Linear Models for Classification           | [PPTX](https://changgunguniversity-my.sharepoint.com/:p:/g/personal/d000019097_cgu_edu_tw/cQqpNiPbURvBTauu12aVcYRcEgUCCMl_zhejyTvXS6d10WMLlQ)           | [YouTube](https://youtu.be/1e22PlePgcU)            |          |
 |12  |11/23 |         | Observed holiday, no course |            |             | CGU Sports Day   |
-|13  |11/30 | Yang    | Linear Models for Classification and Trees | [PPTX](https://changgunguniversity-my.sharepoint.com/:p:/g/personal/d000019097_cgu_edu_tw/cQpIVf2phdSUR6fTVW5x0rZkEgUCp0YBlRHvI1Om9UI9N5nlNQ)           |            |          |
+|13  |11/30 | Yang    | Linear Models for Classification and Trees | [PPTX](https://changgunguniversity-my.sharepoint.com/:p:/g/personal/d000019097_cgu_edu_tw/cQpIVf2phdSUR6fTVW5x0rZkEgUCp0YBlRHvI1Om9UI9N5nlNQ)           | [YouTube](https://youtu.be/YQd-wwkE9kA)           |          |
 |14  |12/7  | Yang    | Neural Networks    |            |            |          |
 |15  |12/14 | Yang    | Natural Language Processing and Reinforcement learning             |            |            |          |
 |16  |12/21 |         | Paper Presentation                |            |            |          |
