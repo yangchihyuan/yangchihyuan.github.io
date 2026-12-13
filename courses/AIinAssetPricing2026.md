@@ -33,7 +33,7 @@ To be announced
 |12  |11/23 |         | Observed holiday, no course |            |             | CGU Sports Day   |
 |13  |11/30 | Yang    | Linear Models for Classification and Trees | [PPTX](https://changgunguniversity-my.sharepoint.com/:p:/g/personal/d000019097_cgu_edu_tw/cQpIVf2phdSUR6fTVW5x0rZkEgUCp0YBlRHvI1Om9UI9N5nlNQ)           | [YouTube](https://youtu.be/YQd-wwkE9kA)           |          |
 |14  |12/7  | Yang    | Trees    | [PPTX](https://changgunguniversity-my.sharepoint.com/:p:/g/personal/d000019097_cgu_edu_tw/cQorhbejc2Y9RYdkiOkOBMvbEgUDfEtIzWv-wDkQFle089Mdmg)           | [YouTube](https://youtu.be/BmtZ-H6LuLg)           |          |
-|15  |12/14 | Yang    | Neural Networks             |            |            |          |
+|15  |12/14 | Yang    | Neural Networks             | [PPTX](https://changgunguniversity-my.sharepoint.com/:p:/g/personal/d000019097_cgu_edu_tw/cQqhe46nIZ53SpKHZdeV6AzfEgUD4dUvfzqhrsBV0coUT05qkw)           |            |          |
 |16  |12/21 |         | Paper Presentation                |            |            |          |
 
 <br/>
