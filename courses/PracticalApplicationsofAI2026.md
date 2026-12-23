@@ -56,8 +56,17 @@ title: "人工智慧應用實務 2026 秋季學期"
 |3|先別匯款|林子軒 (B1228047) |[![參訪網頁](./PracticalApplicationofAI2026/HW3/B1228047林子軒/B1228047林子軒.jpg)](https://opluke.github.io/fraud-check-site/)|[PDF](./PracticalApplicationofAI2026/HW3/B1228047林子軒/B1228047林子軒.pdf)|
 |3|論AI於教學之實際應用|朱語涵 (B1504203)|[![參訪網頁](./PracticalApplicationofAI2026/HW3/B1504203朱語涵/B1504203朱語涵.jpg)](https://canva.link/tg4he0b7ai39c3d)|[PDF](./PracticalApplicationofAI2026/HW3/B1504203朱語涵/B1504203朱語涵.pdf)|
 
-
 <br/>
+
+#### 優秀期末專題展示
+
+組別順序是由學號決定的，都是最高品質的期末專題報告，並非名次。
+
+| 組別 | 題目 | 作者 | 展示 | 報告 |
+|---|---|---|---|---|
+| 1 | Black Barraca | 詹前禹 (B1221114) | [![互動式網頁](./PracticalApplicationofAI2026/TermProject/Work1/B1221114_Black_Baccara_海報.jpg)](https://rex20041130-ux.github.io/black-baccara/) 請點擊海報進入互動式網頁 | [報告 PDF](./PracticalApplicationofAI2026/TermProject/Work1/B1221114_B1221114_Black_Baccara_Report.pdf.pdf) |
+| 2 | 謝幕 | 蔡昀恩 (B1528006) | ![互動式Line](./PracticalApplicationofAI2026/TermProject/Work2/Work2.jpg) ![LineQRCode](./PracticalApplicationofAI2026/TermProject/Work2/Work2_QRCode.png) 請掃瞄QRCode加入LINE官方帳號 | [報告 PDF](./PracticalApplicationofAI2026/TermProject/Work2/B1528006_B1528006%20期末專題成果報告.pdf)  |
+| 3 | 未歸 | 蔡雅蓁 (B1528033) 曾若涵 (B1528041) 廖千薰 (B1528044) | [![互動式網頁](./PracticalApplicationofAI2026/TermProject/Work3/Work3.jpg)](https://tsaiyz.github.io/website/) 請點擊海報進入互動式網頁 | [報告 PDF](./PracticalApplicationofAI2026/TermProject/Work3/B1528033_專題報告.pdf) |
 
 #### 教科書
 無教科書，因為本門課涵蓋的內容非常廣，沒有任何一本教科書能完全涵蓋所有內容。而且本課程的內容每年都會有新的工具出現，因此課程的教材會隨著時間而更新。
